@@ -8,3 +8,10 @@
 - Kildekontrol: Griffiths 5. udgaves indholdsfortegnelse og EM2-programmet understøtter kapitel- og sideinddeling; tilgængelig uge-3-seddel dækker især kapitel 8. Eksamenstilknytninger og EM1-pensum er endnu ikke kortlagt/verificeret i dette arbejde.
 - Validering: genlæst plan via GitHub og kontrolleret modul-ID'er. Ingen kodeændringer eller relevante kodetests. Lokalt working tree og komplet arkivtræ var ikke tilgængelige via connectoren; eksisterende AGENTS.md og main-HEAD kontrolleret. Ingen eksisterende filer ændret eller kildematerialer uploadet.
 - Næste trin: find kapitel-9-opgaveseddel og verificér relevante eksamensopgaver; start derefter EM2-09-01. Find EM1-materialets mappe og officiel kursusafgrænsning inden endelig repetitionsplan.
+
+## 2026-12-08 – EM1-kildegrundlag modtaget
+
+- [EM1_EKSAMENSPLAN.md](EM1_EKSAMENSPLAN.md) oprettet i commit `84e910329a00b59a40b8f45da4671bb46b2fd19b`. Fælles plan opdateret i `c2f3efcc336d9a510a9e02d8cb98c92c5b3a1e3a`.
+- To billeder af undervisningsplanen, 11 eksamenssæt (63 hovedopgaver, 154 delspørgsmål) og facitark modtaget. Ugeøvelser transskriberet; alle hovedopgaver klassificeret efter emne. Kapitel 7 afgrænset til 7.3.4; kapitel 1 integreres. 12 repetitionsmoduler, alle ikke startet.
+- Validering: genlæst GitHub-filen; 11 eksamensrækker og 12 modulrækker. Eksamensforsider styrer datoerne, også hvor facit bruger februar i stedet for januar. Ingen undervisning, løsninger eller personlig progressionsregistrering påbegyndt.
+- Mangler: fodnoter i skemaet, eventuelle særskilte afleveringsopgaver, kommende EM1-eksamensdato, og valg af ubrugt prøveeksamenssæt. EM2 kapitel 9 afventer fortsat korrekt ugeopgaveseddel og verificeret eksamenskort. Ingen originalfiler uploadet til det offentlige arkiv.
