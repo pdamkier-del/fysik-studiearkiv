@@ -1,6 +1,6 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.0 · 8. december 2026
+Version 1.1 · 8. december 2026
 
 ## Formål og arbejdsform
 
@@ -48,23 +48,10 @@ Før modul 1: den tilgængelige uge-3-opgaveseddel omhandler hovedsageligt kapit
 
 ## EM1 · Komprimeret eksamensrepetition
 
-Foreløbig plan, baseret på Griffiths' kapitelstruktur, ikke et verificeret EM1-pensum. Den eksisterende mappe med EM1-opgaver og eksamenssæt skal findes og læses, før den endelige prioritering og konkrete opgaveplan fastlægges.
-
-| Modul | Kapitel | Fokus |
-|---|---|---|
-| EM1-01 | 1: Vector Analysis | Gradient, divergens, rotation, integralteoremer, koordinater, deltafunktion |
-| EM1-02 | 2: Electrostatics | Coulomb, Gauss, potentialer, energi, ledere, kapacitorer |
-| EM1-03 | 3: Potentials | Laplace/Poisson, entydighed, spejlladninger, separation, multipoler |
-| EM1-04 | 4: Electric Fields in Matter | Polarisation, bundne ladninger, D-felt, dielektriske randbetingelser |
-| EM1-05 | 5: Magnetostatics | Lorentzkraft, Biot–Savart, Ampère, vektorpotentiale, magnetiske dipoler |
-| EM1-06 | 6: Magnetic Fields in Matter | Magnetisering, bundne strømme, H-felt, lineære medier og randbetingelser |
-| EM1-07 | 7: Electrodynamics | Ohm, emk, Faraday, induktans, Maxwell og randbetingelser |
-| EM1-08 | Tværgående | Blandede eksamensopgaver, fejlregister, prøveeksamen og formeloversigt |
-
-For hvert kapitel: start med en kort diagnostisk opgave eller spørgsmål. Hvis metoden allerede beherskes, spring den lange teori over og gå direkte til autentisk opgavetræning; ved fejl genopfriskes den præcise teori og prøves igen. Prioritér efter pensum, konkrete ugentlige opgaver, dokumenterede eksamensmønstre og egne svagheder. Der fastsættes ingen eksamensdato eller tidsplan uden bekræftet dato og materiale.
+Den konkrete, kildebaserede plan findes i [EM1_EKSAMENSPLAN.md](EM1_EKSAMENSPLAN.md). Den bygger på undervisningsplanen 31/8–23/10 2026 samt 11 tidligere eksamenssæt og facit. Pensum er kapitel 2–6 og §§7.1–7.3.4; kapitel 1 integreres. Planen indeholder hele det viste øvelsesprogram, 63 hovedopgaver og 12 repetitionsmoduler inklusive prøveeksamen. EM1 gennemgås adaptivt med diagnostiske opgaver, kort målrettet teori og autentisk eksamenstræning. Alle moduler står som ikke startet. Fodnoter til øvelsesprogrammet, kommende eksamensdato og selve afleveringsopgaverne er ikke tilgængelige endnu.
 
 ## Næste trin
 1. Identificér den korrekte EM2-ugeopgaveseddel og kortlæg faktiske kapitel-9-eksamensopgaver.
 2. Fastlæg rækkefølge og prioritet for de konkrete opgaver.
 3. Start EM2-09-01 efter aftale og før noter løbende.
-4. Find EM1-mappen, kursusprogram og eksamensdato; udarbejd tilsvarende kildeverificeret opgavekort og komprimeret repetitionsplan.
+4. Før EM1-start: fastlæg eksamensdato, vælg ubrugt prøveeksamenssæt, og indhent eventuelle manglende fodnoter og afleveringsopgaver.
