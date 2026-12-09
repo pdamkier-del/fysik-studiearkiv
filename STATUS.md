@@ -22,3 +22,10 @@
 - 27 på forhånd planlagte dellektioner følger Griffiths §9.1.1–9.5.3 og slutopgaverne; 20 metoder, skitseplaner og bogopgaveplaceringer. Genlæst manuskript fra GitHub (28 nummererede lektionslinjer). Det er et stikordsmanuskript, ikke fuldt skrevne elevnoter eller løsningsforslag.
 - Undervisning: §9.1.1 profiltransport og strengens PDE gennemgået, miniopgave om hastighed korrekt. Fortsæt med kæderegelsbeviset s.392, derefter (9.5)–(9.6), opgave 9.1–9.2. Tidlig introduktion til harmoniske variable behandles som forhåndsvisning.
 - Kilder: trykte sider 390–441 gennemgået i PDF-tekst; s.390 visuelt kontrolleret. Kapitel-9-ugeopgaveseddel mangler fortsat; eksamenskandidater kontrolleres før brug. Ingen originale filer publiceret.
+
+## 2026-12-09 – Bindende kildebaseret opgaveplan
+
+- Kapitelmanuskript opdateret i `c378fc5ce7553a7f52eeb19cf61d08e094006954`, fælles plan v1.3 i `051f48fe5b5edca871f94e21788d4a311a6c39e3`. Kun aktuelle ugeopgaver og autentiske tidligere eksamensopgaver regnes; øvrige bogopgaver og selvkonstruerede opgaver udelades.
+- 15 EM2-eksamenssæt gennemgået i PDF-tekst; konkrete delspørgsmål placeret efter nødvendige teoriafsnit, med reserveopgaver til repetition. Ikke en fuldstændig frekvensanalyse; originale figurer og facit kontrolleres ved brug. Kapitel-9-ugesedlen mangler; uge 3 har ingen kapitel-9-opgaver.
+- §9.1.1 gennemgået, inkl. kæderegelsbevis og superposition; Griffiths 9.1–9.2 udelades. Næste §9.1.2, første faste eksamensstop re2021 B.4 efter §9.2.2. Faktisk noterede metoder 1–4 bevares.
+- Validering: begge opdaterede planer genlæst på main, opgavefilter, bindende tabel, første opgavestop, aktuel position og versionsnummer kontrolleret. Ingen kodeændringer; ingen originale kursusfiler offentliggjort. Manglende ugeseddel er eneste blocker for komplet ugeopgaveplan. Lokal working tree ikke tilgængelig via connectoren.
