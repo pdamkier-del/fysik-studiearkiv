@@ -15,3 +15,10 @@
 - To billeder af undervisningsplanen, 11 eksamenssæt (63 hovedopgaver, 154 delspørgsmål) og facitark modtaget. Ugeøvelser transskriberet; alle hovedopgaver klassificeret efter emne. Kapitel 7 afgrænset til 7.3.4; kapitel 1 integreres. 12 repetitionsmoduler, alle ikke startet.
 - Validering: genlæst GitHub-filen; 11 eksamensrækker og 12 modulrækker. Eksamensforsider styrer datoerne, også hvor facit bruger februar i stedet for januar. Ingen undervisning, løsninger eller personlig progressionsregistrering påbegyndt.
 - Mangler: fodnoter i skemaet, eventuelle særskilte afleveringsopgaver, kommende EM1-eksamensdato, og valg af ubrugt prøveeksamenssæt. EM2 kapitel 9 afventer fortsat korrekt ugeopgaveseddel og verificeret eksamenskort. Ingen originalfiler uploadet til det offentlige arkiv.
+
+## 2026-12-09 – Fast EM2 kapitel 9 undervisningsrækkefølge
+
+- [Undervisningsmanuskript](EM2_KAPITEL9_UNDERVISNINGSMANUSKRIPT.md) oprettet i `bace860ec7560b5e2786671a579ae142a0a5e3d0`, fælles plan version 1.2 i `f00efdfe1a55e4fbffce38224b1e94dad0fc05cd`.
+- 27 på forhånd planlagte dellektioner følger Griffiths §9.1.1–9.5.3 og slutopgaverne; 20 metoder, skitseplaner og bogopgaveplaceringer. Genlæst manuskript fra GitHub (28 nummererede lektionslinjer). Det er et stikordsmanuskript, ikke fuldt skrevne elevnoter eller løsningsforslag.
+- Undervisning: §9.1.1 profiltransport og strengens PDE gennemgået, miniopgave om hastighed korrekt. Fortsæt med kæderegelsbeviset s.392, derefter (9.5)–(9.6), opgave 9.1–9.2. Tidlig introduktion til harmoniske variable behandles som forhåndsvisning.
+- Kilder: trykte sider 390–441 gennemgået i PDF-tekst; s.390 visuelt kontrolleret. Kapitel-9-ugeopgaveseddel mangler fortsat; eksamenskandidater kontrolleres før brug. Ingen originale filer publiceret.
