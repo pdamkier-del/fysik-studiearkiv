@@ -1,6 +1,6 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.1 · 8. december 2026
+Version 1.2 · 8. december 2026
 
 ## Formål og arbejdsform
 
@@ -29,7 +29,13 @@ Præsentation: én overskuelig faglig del pr. tur, formler i LaTeX, konsistent n
 ### Noteskabelon
 For hvert modul: fysisk idé; notation og enheder; centrale ligninger med gyldighedsbetingelser; nødvendige udledninger; opgavemetoder; verificerede eksamensreferencer; typiske fejl; relevante forbindelser. Tilføj egne fejl og rettelser fra løste opgaver. Bevar en kort formeloversigt og et emneindeks. Status i et dokument er ikke det samme som dokumenteret beherskelse.
 
+## Forberedelse før undervisning
+
+For hvert kapitel udarbejdes et kildebaseret undervisningsmanuskript med faste dellektioner i lærebogens rækkefølge, læseankre, udledninger, noteskitser, nummererede metoder og konkrete øvelsesstop. Før hver lektion kontrolleres originalafsnit og opgavetekster. Supplerende stof mærkes, og fremadrettede spørgsmål besvares kort med henvisning til deres senere placering. Metoden gælder også EM1, med komprimeret teori.
+
 ## EM2 · Kapitel 9: Electromagnetic Waves
+
+Styrende lektionsrækkefølge: [EM2_KAPITEL9_UNDERVISNINGSMANUSKRIPT.md](EM2_KAPITEL9_UNDERVISNINGSMANUSKRIPT.md). De otte moduler nedenfor er grupperinger af bogens underafsnit, ikke en alternativ rækkefølge.
 
 Afgrænsning: alene kapitel 9 i den aktuelle uge, efter aftale; det officielle program omfatter også kapitel 10. Sidehenvisninger er til 5. udgave.
 
@@ -44,7 +50,7 @@ Afgrænsning: alene kapitel 9 i den aktuelle uge, efter aftale; det officielle p
 | EM2-09-07 | 9.5, s. 430–437 | Bølgeledere, TE/TM/TEM, cutoff, koaksialkabel | Ikke startet |
 | EM2-09-08 | s. 437–441 + eksamener | Samlet eksamenstræning, fejlrevision og færdiggørelse af noter | Ikke startet |
 
-Før modul 1: den tilgængelige uge-3-opgaveseddel omhandler hovedsageligt kapitel 8. Find den korrekte kapitel-9-opgaveseddel og gennemgå de faktiske gamle eksamenssæt. Indsæt dokumenterede opgave-ID'er i hvert modul før træning; den foreløbige modulinddeling er ikke en verificeret eksamensfrekvensanalyse. Griffiths 9.1 og 9.2 kan bruges til bølgeligning og stående bølger, hvis relevante efter kildekontrollen.
+Før modul 1: den tilgængelige uge-3-opgaveseddel omhandler hovedsageligt kapitel 8. Find den korrekte kapitel-9-opgaveseddel og gennemgå de faktiske gamle eksamenssæt. Indsæt dokumenterede opgave-ID'er i hvert modul før træning; den foreløbige modulinddeling er ikke en verificeret eksamensfrekvensanalyse. Griffiths 9.1 og 9.2 er placeret ved afslutningen af §9.1.1. Aktuel position er kæderegelsbeviset s.392; se manuskriptet.
 
 ## EM1 · Komprimeret eksamensrepetition
 
