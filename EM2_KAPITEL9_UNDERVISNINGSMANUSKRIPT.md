@@ -1,8 +1,9 @@
 # EM2 – Kapitel 9: fast undervisningsmanuskript
-Opdateret 10. december 2026 · Griffiths 5. udgave, trykte sider 390–441.
+Opdateret 11. december 2026 · Griffiths 5. udgave, trykte sider 390–441.
 Dette er en forberedt lektionsrækkefølge og fagligt manuskript i stikord, ikke færdige elevnoter eller gengivelse af lærebogen. Følg rækkefølgen. De otte moduler i den fælles plan er kun praktiske grupperinger.
 
 ## Regler for undervisningen
+- Den fælles plan v1.5 har forrang for arbejdsformen: hele lektionens teori før noter; metoder direkte efter relevant teori i de samlede noter; mundtlig forskningsorienteret selvtest uden noter efter lektionen. Undgå gentagelser og bevar hele pensum. Ugeopgaver kan samles i særskilte sessioner.
 - Åbn det aktuelle afsnit i Griffiths før undervisning. Følg bogens delafsnit, notation, eksempler og progression; afslut det aktuelle afsnit før næste.
 - For hver lektion: (1) læseanker og mål, (2) fysisk idé med korrekt figur, (3) bogens udledning trinvis, (4) korte håndskrivbare noter, (5) nummereret opgavemetode med gyldighed, (6) gennemse relevante eksamensopgaver som metodegrundlag; regn aktuelle ugeopgaver én ad gangen, (7) feedback og afslutningskontrol.
 - Noter: adskil fysisk intuition, matematik og opgavemetoder. Angiv symboler/enheder, antagelser og begrænsninger. Brug korrekte koordinatakser, skalaer, vektorer og fortegn. Skitser skal være lette at tegne efter.
@@ -120,3 +121,7 @@ Kilde: EM2_opgaver_uge4.pdf, s.1, fundet i filbiblioteket; bogopgavenumre og pla
 | 9.36, s.438 | Refleksion ved perfekt leder, strålingstryk | Efter 9.4.2 (genbrug 9.2.3) |
 
 Ugeopgaver: 0/9 almindelige, 0/1 frivillig dokumenteret færdig i dette forløb. Næste handling: 9.8a, ikke en ny eksamensopgave. Tidsplan: første syv opgaveenheder 2–3 t; §9.3 2–3 t; §9.4 3–4 t; resterende ugeopgaver 1–2 t; §9.5 2–3 t. Samlet 10–15 t, ekskl. selvstændig eksamenstræning. Frivillig 9.41 kan tages efter §9.3, ikke nødvendigvis vente til lederteori.
+
+## Aktuel status – 11. december 2026
+16/27 planlagte blokke (59,3 %; inkl. bortfaldet blok 5). §9.1–9.2 og §9.3.1–2 gennemgået, M1–M13. Blok 17: fasematchning, refleksionsloven og Snell gennemgået i dialog, endnu ikke samlet i noter; behold konservativ tæller 16/27 indtil 9.3.3-noter er samlet. Næste: genoptag Fresnel §9.3.3.3 (præsenteret, ikke gennemgået); derefter energiflow, Brewster, totalrefleksion, samlede noter med M14.1–5 og mundtlig selvtest. M14.1 tidligere præsenteret, men noteskrivning udskudt til lektionens afslutning.
+Uge 4: 9.8, 9.9 og 9.13 behandlet i dialog; 9.11d delvis (dæmpet ODE opstillet); LC påbegyndt, udskydes efter behov til minikursus; 3a præsenteret, ikke løst; 3b ikke påbegyndt. 3c efter 9.4.1; 9.36 efter 9.4.2; 9.41 frivillig efter 9.3.3. Ingen påstand om selvstændig beherskelse. LC-minikursus efter kapitel 12 før eksamenstræning, jf. fælles plan.
