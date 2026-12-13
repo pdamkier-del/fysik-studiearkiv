@@ -1,5 +1,5 @@
 # EM2 – Kapitel 9: fast undervisningsmanuskript
-Opdateret 11. december 2026 · Griffiths 5. udgave, trykte sider 390–441.
+Opdateret 13. december 2026 · Griffiths 5. udgave, trykte sider 390–441.
 Dette er en forberedt lektionsrækkefølge og fagligt manuskript i stikord, ikke færdige elevnoter eller gengivelse af lærebogen. Følg rækkefølgen. De otte moduler i den fælles plan er kun praktiske grupperinger.
 
 ## Regler for undervisningen
@@ -125,3 +125,15 @@ Ugeopgaver: 0/9 almindelige, 0/1 frivillig dokumenteret færdig i dette forløb.
 ## Aktuel status – 11. december 2026
 16/27 planlagte blokke (59,3 %; inkl. bortfaldet blok 5). §9.1–9.2 og §9.3.1–2 gennemgået, M1–M13. Blok 17: fasematchning, refleksionsloven og Snell gennemgået i dialog, endnu ikke samlet i noter; behold konservativ tæller 16/27 indtil 9.3.3-noter er samlet. Næste: genoptag Fresnel §9.3.3.3 (præsenteret, ikke gennemgået); derefter energiflow, Brewster, totalrefleksion, samlede noter med M14.1–5 og mundtlig selvtest. M14.1 tidligere præsenteret, men noteskrivning udskudt til lektionens afslutning.
 Uge 4: 9.8, 9.9 og 9.13 behandlet i dialog; 9.11d delvis (dæmpet ODE opstillet); LC påbegyndt, udskydes efter behov til minikursus; 3a præsenteret, ikke løst; 3b ikke påbegyndt. 3c efter 9.4.1; 9.36 efter 9.4.2; 9.41 frivillig efter 9.3.3. Ingen påstand om selvstændig beherskelse. LC-minikursus efter kapitel 12 før eksamenstræning, jf. fælles plan.
+
+## Aktuel status og uge 5 – 13. december 2026
+Denne status har forrang over historiske statuslinjer. §9.3.3.1–6 er gennemgået i dialog, inkl. begge polarisationer, energiflow, Brewster, totalrefleksion og uddybning af evanescente felter, energitæthed og Poyntingflux. Noter er skrevet frem til kritisk vinkel; resten af 7.1–7.6 og M14.5 er præsenteret, men endnu ikke skrevet af den studerende. M14.1–5 er præsenteret. Behold konservativ 16/27 (59,3 %) indtil noterne er færdige; derefter 18/27 (66,7 %). Mundtlig selvtest af §9.3 afventer. Den tidlige præsentation af §9.4.1 var en forhåndsvisning, ikke færdig lektion; næste teori efter noterne og selvtesten er blok 19. Uge 4: 9.41 delvist dækket gennem teorien, ikke hele opgaven løst; øvrige opgavestatusser som 11/12. Udskudte ugeopgaver genoptages separat.
+
+Uge 5 (EM2_opgaver_uge5.pdf, s.1; opgaver genkontrolleret i Griffiths 5. udgave, faktiske trykte sider nedenfor):
+| Opgave | Placering | Indhold | Status |
+|---|---|---|---|
+| 9.28, s.433 | Blok 24, §9.5.1 | Udled 9.181–9.183; integrér i teori så udledningen ikke gentages | Ikke startet |
+| 9.30, s.436 | Blok 25, §9.5.2 | TE-modes, cutoff, enkeltmode-interval og bølgelængde | Ikke startet |
+| 9.31, s.436 | Blok 25, §9.5.2 | Vis P/U pr. længde = gruppehastighed | Ikke startet |
+| 9.42, s.440 | Efter blok 25, evt. efter 26 | Lukket resonanshulrum, TE/TM-resonansfrekvenser og felter; supplement indgår i §9.5 uden ny tælleblok | Ikke startet |
+Kapitel-10-opgaver 10.3, 10.4 og ordinær 2019 B4–B5 er placeret i [kapitel 10–12-planen](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md). Uge 5 i alt 7 opgaveenheder, heraf 4 i kapitel 9 og 3 i kapitel 10. De to øvrige frivillige eksamensopgaver i samme 2019-sæt gemmes til eksamenstræning. Ingen originale filer publiceret.
