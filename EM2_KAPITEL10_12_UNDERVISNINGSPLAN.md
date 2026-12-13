@@ -1,5 +1,5 @@
 # EM2 – Undervisningsplan kapitel 10–12
-10. december 2026 · Planlagt undervisning, ikke færdige noter eller løsningsforslag.
+Opdateret 13. december 2026 · Planlagt undervisning, ikke færdige noter eller løsningsforslag.
 
 Følger [den fælles undervisningsmetode](UNDERVISNINGSPLAN_EM1_EM2.md) og [kapitel 9](EM2_KAPITEL9_UNDERVISNINGSMANUSKRIPT.md). Kilder: Griffiths, Introduction to Electrodynamics, 5. udgave (2024), trykte sider 442–577; Program EM2 2026–2027; 15 gamle EM2-eksamenssæt. Bogens indholdsfortegnelse og eksamenshenvisninger er kontrolleret mod tekstudtræk. Originalside, figurer, formler og eventuelt facit kontrolleres før brug. Ingen originale kursusfiler offentliggøres.
 
@@ -7,62 +7,94 @@ Følger [den fælles undervisningsmetode](UNDERVISNINGSPLAN_EM1_EM2.md) og [kapi
 - Bogens nummerering anvendes (fx 10.1.1); mindre undervisningstrin nummereres derefter. En lektion er en faglig blok, ikke et antal chatbeskeder.
 - Ved hvert underafsnit: fysisk motivation, teori, udledning, håndskrivbare noter, eksamensbaserede selvstændige opgavemetoder, relevante ugeopgaver. Fortsæt først når den studerende er klar.
 - Gamle eksamensopgaver læses som grundlag for metoder og typiske opgaveformuleringer. Fuld løsning reserveres til eksamenstræning, medmindre særskilt aftalt.
-- Kun aktuelle ugeopgaver og autentiske eksamensopgaver bruges til regning; øvrige bogopgaver er ikke obligatoriske. Ugesedler for kapitel 10–12 afventes. Tilføj alle relevante opgavenumre og placeringer, når de kommer; ingen opdigtede opgaver.
+- Kun aktuelle ugeopgaver og autentiske eksamensopgaver bruges til regning; øvrige bogopgaver er ikke obligatoriske. Uge 5-sedlen er modtaget; senere ugesedler afventes. Tilføj alle relevante opgavenumre og placeringer, når de kommer; ingen opdigtede opgaver.
 - Skeln mellem gennemgået teori, noter, opgavereferencer læst, opgaver løst og dokumenteret beherskelse.
 - Metodenummerering M22–M49 er foreløbig og fortsætter efter M1–M21 i kapitel 9. Genbrug eksisterende metoder frem for gentagelser; saml eller opdel efter behov, bevar allerede noterede numre.
 
 ## Oversigt og milepæle
 | Kapitel | Lektioner | Teoritid inkl. noter | Målperiode |
 |---|---:|---|---|
-| 9 | 14/27 planlagte blokke gennemgået pr. 10/12 | 7–10 timer resterende teori; 10–15 inkl. kendte ugeopgaver | 10.–13. december |
-| 10 | 0/12 | 6–9 timer | 14.–18. december |
-| 11 | 0/12 | 6–9 timer | 4.–8. januar; eventuelt forspring i juleferien |
-| 12 | 0/16 | 8–12 timer | 11.–15. januar |
+| 9 | 16/27 planlagte blokke (konservativ tæller pr. 13/12; §9.3.3-teori gennemgået, noter afventer) | 7–10 timer resterende teori; 10–15 inkl. kendte ugeopgaver | 10.–13. december |
+| 10 | 0/12 | 6–8,5 timer teori/noter; ca. 7,5–10,5 timer inkl. ugeopgaver og selvtest | 16.–20. december (studiemål) |
+| 11 | 0/12 | 6–9 timer | 21.–27. december (studiemål) |
+| 12 | 0/16 | 8–12 timer | 28. december–10. januar (studiemål) |
 | Eksamenstræning | separat | fastlægges senere | 18.–22. januar |
-Officielt program: uge 50 kap. 9–10; uge 51 §§10.1–10.3, dog ikke 10.2.2; juleferie uge 52–53; uge 1 kap. 11; uge 2 kap. 12; eksamen uge 4 (25.–29. januar 2027, præcis dato ikke angivet). Samlet 53 resterende planlagte blokke, heraf 1 tidligere reserveret til kapitel-9-repetition. Estimat 30–45 timer inkl. kendte kapitel-9-opgaver, ekskl. fremtidige ugeopgaver, afleveringer, lab og egentlig eksamenstræning. Personlige milepæle er forslag, ikke officielle frister.
+Officielt program: uge 50 kap. 9–10; uge 51 §§10.1–10.3, dog ikke 10.2.2; juleferie uge 52–53; uge 1 kap. 11; uge 2 kap. 12; eksamen uge 4 (25.–29. januar 2027, præcis dato ikke angivet). Samlet 51 resterende planlagte blokke pr. 13/12, heraf 1 tidligere reserveret til kapitel-9-repetition. Estimat 30–45 timer inkl. kendte kapitel-9-opgaver, ekskl. fremtidige ugeopgaver, afleveringer, lab og egentlig eksamenstræning. Personlige milepæle er forslag, ikke officielle frister.
 
 ## Kapitel 10 – Potentials and Fields (s. 442–471)
-0/12 lektioner; 7 udvalgte eksamensreferencer (opgavegrupper, ikke alle delspørgsmål). Ugeopgaver: afventer.
+0/12 lektioner; uge 5: tre opgaveenheder (fire delspørgsmål/opgavestop i planen nedenfor). 15 verificerede eksamensblokke med eksplicit potentialindhold eller felter fra jævnt bevægende punktladninger, heraf 12 til 10.1 og 3 til 10.3. Ingen selvstændig blok udvalgt til 10.2. Ikke en udtømmende klassifikation af indirekte relevante spørgsmål.
 
-### 10.1 Potentialformulering (0/6)
-| Blok | Afsnit | Indhold, udledning og notefokus |
-|---|---|---|
-| 1 | 10.1.1, s.442 | Skalar- og vektorpotentialer: B=curl A, E=−grad V−∂A/∂t; udled fra Maxwell |
-| 2 | 10.1.1 | Koblede differentialligninger for V og A |
-| 3 | 10.1.2, s.445 | Gauge: A′=A+grad χ, V′=V−∂χ/∂t; vis invarians |
-| 4 | 10.1.2 | Konstruér χ, kontrollér integrabilitet og genfind felterne |
-| 5 | 10.1.3, s.446 | Coulomb- og Lorenz-gauge; afkobling og potentialernes bølgeligninger |
-| 6 | 10.1.4, s.448 | Lorentzkraft i potentialform, total afledt, kanonisk impuls |
-Eksamensreferencer: ord. 2023 C.6–8 (felter, kilder, gauge); re. 2020 D.7–8 (gauge og potentialer); ord. 2019 B.4–5 (A′=0 og felter); ord. 2025 B.4–6 (dimensioner, felter, kontinuitet, energi). Supplerende kandidat: ord. 2022a C.7–8.
+### 10.1 Potentialformulering (0/6), s.442–450
+| Blok | Afsnit | Indhold, udledning og metode | Opgavestop |
+|---|---|---|---|
+| 1 | 10.1.1.1, s.442–445 | Skalar- og vektorpotentialer: B=curl A, E=−grad V−∂A/∂t; udled fra Maxwell, hvorfor E ikke alene er en gradient; M22 | — |
+| 2 | 10.1.1.2 | Koblede differentialligninger for V og A, ladning/strøm, kontinuitet, M23 | Griffiths 10.4 |
+| 3 | 10.1.2.1, s.445–446 | Gaugefrihed: A′=A+grad λ, V′=V−∂λ/∂t; vis feltinvarians; M24 | — |
+| 4 | 10.1.2.2 | Konstruér λ, kontrollér integrabilitet og betingelser for V′=0 eller A′=0, genfind felterne; M24 fortsat | Griffiths 10.3; ord. EM2 2019 B4–B5 |
+| 5 | 10.1.3, s.446–448 | Coulomb- og Lorenz-gauge; d'Alembert-operator, afkobling og inhomogene bølgeligninger; M25 | — |
+| 6 | 10.1.4, s.448–450 | Lorentzkraft i potentialform, total afledt, kanonisk impuls p_can=p+qA, energiligning og relation til analytisk mekanik; M26 | — |
 
-### 10.2 Kontinuerte fordelinger (0/2)
+### 10.2 Kontinuerte fordelinger (0/2), s.450–456
 | Blok | Afsnit | Indhold |
 |---|---|---|
-| 7 | 10.2.1, s.450 | Retarderet tid, kausalitet, kilde- og observationskoordinat |
-| 8 | 10.2.1 | Retarderede potentialer, kildeintegraler, begrænsninger |
-| — | 10.2.2, s.454 | Jefimenkos ligninger: springes over ifølge kursusprogram |
-Figur: kilde r′ ved t_r=t−R/c, observatør r ved t, R=|r−r′|. Ingen selvstændig eksamensreference udvalgt; forudsætning for 10.3 og 11.
+| 7 | 10.2.1.1, s.450–454 | Retarderet tid, kausalitet, kilde- og observationskoordinat; R=|r−r′| og t_r=t−R/c |
+| 8 | 10.2.1.2 | Retarderede potentialer, kildeintegraler, begrundelse og kontrol af bølgeligning og Lorenz-betingelse, statisk grænse; M27 |
+| — | 10.2.2, s.454–456 | Jefimenkos ligninger: springes over ifølge kursusprogram |
+Figur: kilde r′ ved t_r=t−R/c, observatør r ved t. Ingen selvstændig eksamensreference udvalgt; forudsætning for 10.3 og 11.
 
-### 10.3 Punktladninger (0/4)
+### 10.3 Punktladninger (0/4), s.456–468
 | Blok | Afsnit | Indhold |
 |---|---|---|
-| 9 | 10.3.1, s.456 | Retarderet position, implicit lysrejsetidsligning |
-| 10 | 10.3.1 | Udledning af Liénard–Wiechert-potentialer, geometrisk faktor |
-| 11 | 10.3.2, s.462 | Felter fra bevæget og accelereret punktladning, hastigheds-/accelerationsled |
-| 12 | 10.3.2 | Konstant hastighed, geometri, specialtilfælde og beregning |
-Eksamensreferencer: ord. 2024 B.4–5 (potential og E hos to observatører); ord. 2023 D.9–10 (B, impulstæthed og E fra jævn bevægelse); re. 2023 D.9–10 (felter fra bevæget elektron).
+| 9 | 10.3.1.1, s.456–462 | Retarderet position, implicit lysrejsetidsligning, én retarderet løsning for subluminal bevægelse; M27 udvides |
+| 10 | 10.3.1.2 | Udledning af Liénard–Wiechert-potentialer, geometrisk faktor, konstant hastighed og statisk grænse; M28 |
+| 11 | 10.3.2.1, s.462–468 | Differentiering af retarderede størrelser; E og B fra bevæget og accelereret punktladning, hastigheds-/accelerationsled, afstandsafhængighed; M29.1 |
+| 12 | 10.3.2.2 | Konstant hastighed, geometri, specialtilfælde og lavhastighedsgrænse, nær-/strålingsfelt, overgang til kap.11 og 12; M29.2 |
+
+### Uge 5 – aktiv opgaveregning (0/3 opgaveenheder; B4 og B5 tælles som to stop)
+Kilde: EM2_opgaver_uge5.pdf, s.1, og Griffiths 5. udgave s.446. Opgavenumrene styrer, hvor ugesedlens sidetal afviger.
+| Opgave | Efter blok | Fokus | Status |
+|---|---:|---|---|
+| 10.4 | 2 | Planbølge fra A, E/B, Maxwell i vakuum og dispersion | Ikke startet |
+| 10.3 | 4 | Radialt potential, E/B og kilder, gaugefunktion | Ikke startet |
+| Ord. 2019 B4 | 4 | Gauge med A′=0 | Ikke startet |
+| Ord. 2019 B5 | 4 | E/B, ladningstæthed og skitse | Ikke startet |
+
+Øvrige uge-5-opgaver 9.28, 9.30, 9.31 og 9.42 ligger i kapitel-9-manuskriptet. Bogopgaver 10.5, 10.8 og 10.9 er alene mulige inspirationsankre til teorikontrol og udledninger, ikke ekstra regneopgaver efter det aftalte opgavefilter.
+
+### Eksamensreferencer (kontrolleret 13. december 2026)
+Alle 15 eksamens-PDF'er i de to kursus-ZIP-arkiver genåbnet via pdftotext -layout; konkrete opgaveblokke med potentialer samt tre blokke om jævnt bevægende punktladninger identificeret. Listen fra samtalen udvides med ord. 2020 B og re. 2018 E. Ikke en fuldstændig optælling af alle indirekte relevante eksamensspørgsmål. Originalside/figur og facit kontrolleres før brug. Kun ord. 2019 B regnes nu som tildelt ugeopgave.
+| Reference | Træningsmål | Blok |
+|---|---|---:|
+| Ord. 2017 E9–10 | Kraft, Maxwell og J | 2,6 |
+| Ord. 2018 E9–10 | Kraft, kilder, energitæthed, gyldighed | 2,6 |
+| Ord. 2019 B4–5 | Gauge og kilder | 4 |
+| Ord. 2020 B4–5 | Cirkulær planbølge fra potentialer og kraft | 2,6 |
+| Ord. 2022a C7–8 | Felter, gauge og kontinuitet | 4 |
+| Ord. 2023 C6–8 | Felter, kilder, gauge | 4 |
+| Ord. 2025 B4–6 | Dimensioner, felter, kontinuitet og energi | 2 |
+| Re. 2018 E9–10 | Kilder fra cylindrisk potential og B | 2 |
+| Re. 2019 C6–8 | Cylinderkoordinater, energi og kraft | 2,6 |
+| Re. 2020 D7–8 | Gauge, kontinuitet, total ladning og gyldighed | 4 |
+| Re. 2021 C7–8 | Ækvivalente potentialer og acceleration | 4,6 |
+| Re. 2024 C6–8 | Gauge, kraft og energi | 4,6 |
+| Ord. 2024 B4–5 | Potential og E hos to observatører | 10–12 |
+| Ord. 2023 D9–10 | B, impulstæthed og E fra jævn bevægelse | 12 |
+| Re. 2023 D9–10 | E/B fra elektron ved konstant fart | 12 |
 
 ### Metoder M22–M29
 | M | Opgavetype |
 |---|---|
 | 22 | E og B fra potentialer |
 | 23 | ρ, J og kontrol af Maxwell/bevarelse |
-| 24 | Konstruér gauge |
-| 25 | Kontrollér Coulomb- og Lorenz-gauge |
-| 26 | Kraft og kanonisk impuls |
-| 27 | Retarderet tid og potentialintegraler |
+| 24 | Konstruér og udfør gauge |
+| 25 | Kontrollér Coulomb- og Lorenz-gauge, forenkl PDE |
+| 26 | Kraft, energi og kanonisk impuls |
+| 27 | Retarderet tid og potentialintegraler, inkl. bevægende kilde |
 | 28 | Liénard–Wiechert-potentialer |
-| 29 | Felter fra bevæget punktladning |
+| 29 | Felter fra bevæget punktladning, generel metode og specialtilfælde |
+
+### Arbejdsform og tidsplan for kapitel 10
+Noter efter hele lektionen, centrale udledninger, metoder placeret direkte ved teorien, korte mundtlige selvtests. Gamle eksamensreferencer anvendes primært som metodegrundlag. Fire fleksible studiesessioner: (1) blok 1–3 + 10.4, 2–2,5 t; (2) blok 4–6 + 10.3 og ord. 2019 B, 2–3 t; (3) blok 7–9, 1,5–2 t; (4) blok 10–12 og repetition, 2–3 t. Samlet skøn 7,5–10,5 t inkl. noter, ugeopgaver og selvtest (delestimater afrundet). Bevar fuldt pensum; justér efter faktisk tid og forståelse. Ingen påstand om at kapitlet er startet.
 
 ## Kapitel 11 – Radiation (s.472–507)
 0/12 lektioner; 6 udvalgte eksamensreferencer. Ugeopgaver: afventer.
