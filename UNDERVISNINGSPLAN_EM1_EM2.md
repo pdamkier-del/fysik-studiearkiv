@@ -1,6 +1,6 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.5 · 11. december 2026
+Version 1.6 · 13. december 2026
 
 ## Formål og arbejdsform
 
@@ -70,17 +70,17 @@ Afgrænsning: alene kapitel 9 i den aktuelle uge, efter aftale; det officielle p
 | EM2-09-07 | 9.5, s. 430–437 | Bølgeledere, TE/TM/TEM, cutoff, koaksialkabel | Ikke startet |
 | EM2-09-08 | s. 437–441 + eksamener | Samlet eksamenstræning, fejlrevision og færdiggørelse af noter | Ikke startet |
 
-Opgaveplan: se kapitel-9-manuskriptet. 16/27 planlagte blokke gennemgået (inkl. bortfaldet blok 5); M1–M13 noteret/gennemgået. §9.3.3.1–2 gennemgået, næste aktive trin §9.3.3.3 Fresnel (tidligere præsenteret, endnu ikke gennemgået af den studerende). Ugeopgaver 9.8, 9.9 og 9.13 behandlet; 9.11d delvis, LC påbegyndt, 3a–b udskudt og ikke løst. Selvstændig beherskelse ikke dokumenteret. Reeksamen 2021 B.4 gennemgået.
+Opgaveplan: se kapitel-9-manuskriptet. 16/27 planlagte blokke gennemgået (inkl. bortfaldet blok 5); M1–M13 noteret/gennemgået. §9.3.3.1–6 gennemgået i dialog; noter skrevet til kritisk vinkel, resten af evanescensnoter (7.1–7.6 og M14.5) afventer indskrivning. Derefter mundtlig selvtest. 18/27 først efter afsluttede noter. Ugeopgaver 9.8, 9.9 og 9.13 behandlet; 9.11d delvis, LC påbegyndt, 3a–b udskudt og ikke løst. Selvstændig beherskelse ikke dokumenteret. Reeksamen 2021 B.4 gennemgået.
 
 ## EM2 · Kapitel 10–12
-[Samlet undervisningsplan for kapitel 10–12](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md): 12 + 12 + 16 planlagte blokke i Griffiths' rækkefølge; metodeforslag M22–M49, konkrete eksamensreferencer og tidsestimater. §10.2.2 udelades ifølge kursusprogrammet. Kommende ugesedler integreres ved modtagelse.
+[Samlet undervisningsplan for kapitel 10–12](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md): 12 + 12 + 16 planlagte blokke i Griffiths' rækkefølge; metodeforslag M22–M49, konkrete eksamensreferencer og tidsestimater. §10.2.2 udelades ifølge kursusprogrammet. Uge 5 er integreret i kapitel 9 og 10; senere ugesedler integreres ved modtagelse. Kapitel 10: 12 blokke, M22–M29, 10.4 efter blok 2, 10.3 og ordinær 2019 B efter blok 4. 15 verificerede eksamensreferencer i kapitel 10 (12 potentialblokke, 3 bevægende punktladninger). Studiemål: teori til og med kapitel 12 senest 10. januar, derefter LC-minikursus og EM1/EM2-eksamenstræning.
 
 ## EM1 · Komprimeret eksamensrepetition
 
 Den konkrete, kildebaserede plan findes i [EM1_EKSAMENSPLAN.md](EM1_EKSAMENSPLAN.md). Den bygger på undervisningsplanen 31/8–23/10 2026 samt 11 tidligere eksamenssæt og facit. Pensum er kapitel 2–6 og §§7.1–7.3.4; kapitel 1 integreres. Planen indeholder hele det viste øvelsesprogram, 63 hovedopgaver og 12 repetitionsmoduler inklusive prøveeksamen. EM1 gennemgås adaptivt med diagnostiske opgaver, kort målrettet teori og autentisk eksamenstræning. Alle moduler står som ikke startet. Fodnoter til øvelsesprogrammet, kommende eksamensdato og selve afleveringsopgaverne er ikke tilgængelige endnu.
 
 ## Næste trin
-1. Genoptag §9.3.3.3 i fokuseret form, afslut §9.3.3 og saml noter med M14 og mundtlig selvtest. Indhent udskudte ugeopgaver i separat session; fortsæt §9.4 og §9.5 i bogens rækkefølge.
+1. Færdiggør indskrivning af §9.3.3 fra 7.1 (kompleks bølgevektor) til 7.6 og M14.5, derefter mundtlig selvtest. Indhent udskudte ugeopgaver i separat session; fortsæt §9.4 og §9.5 i bogens rækkefølge.
 2. Fortsæt efter planen for kapitel 10–12 og indarbejd nye ugesedler. Før hver undervisningsdel kontrolleres bogens originale afsnit og relevante opgavetekster.
-3. Eksamenstræning reserveres til oplæsningsugen, medmindre særskilt aftalt.
+3. Eksamenstræning prioriteres efter kapitel 12 og LC-minikursus, med mål om start i januar før den officielle oplæsningsuge.
 4. Før EM1-start: fastlæg eksamensdato, vælg ubrugt prøveeksamenssæt, og indhent eventuelle manglende fodnoter og afleveringsopgaver.
