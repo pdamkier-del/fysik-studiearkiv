@@ -1,6 +1,6 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.6 · 13. december 2026
+Version 1.7 · 14. december 2026
 
 ## Formål og arbejdsform
 
@@ -73,7 +73,7 @@ Afgrænsning: alene kapitel 9 i den aktuelle uge, efter aftale; det officielle p
 Opgaveplan: se kapitel-9-manuskriptet. 16/27 planlagte blokke gennemgået (inkl. bortfaldet blok 5); M1–M13 noteret/gennemgået. §9.3.3.1–6 gennemgået i dialog; noter skrevet til kritisk vinkel, resten af evanescensnoter (7.1–7.6 og M14.5) afventer indskrivning. Derefter mundtlig selvtest. 18/27 først efter afsluttede noter. Ugeopgaver 9.8, 9.9 og 9.13 behandlet; 9.11d delvis, LC påbegyndt, 3a–b udskudt og ikke løst. Selvstændig beherskelse ikke dokumenteret. Reeksamen 2021 B.4 gennemgået.
 
 ## EM2 · Kapitel 10–12
-[Samlet undervisningsplan for kapitel 10–12](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md): 12 + 12 + 16 planlagte blokke i Griffiths' rækkefølge; metodeforslag M22–M49, konkrete eksamensreferencer og tidsestimater. §10.2.2 udelades ifølge kursusprogrammet. Uge 5 er integreret i kapitel 9 og 10; senere ugesedler integreres ved modtagelse. Kapitel 10: 12 blokke, M22–M29, 10.4 efter blok 2, 10.3 og ordinær 2019 B efter blok 4. 15 verificerede eksamensreferencer i kapitel 10 (12 potentialblokke, 3 bevægende punktladninger). Studiemål: teori til og med kapitel 12 senest 10. januar, derefter LC-minikursus og EM1/EM2-eksamenstræning.
+[Samlet undervisningsplan for kapitel 10–12](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md): 12 + 12 + 16 planlagte blokke i Griffiths' rækkefølge; metodeforslag M22–M49, konkrete eksamensreferencer og tidsestimater. §10.2.2 udelades ifølge kursusprogrammet. Uge 5 og den afsluttende uge 6–7 er integreret. Kapitel 10–12 har samlet 18 tildelte opgaveenheder (9/4/5), heraf 15 fra uge 6–7. Gennemse alle og fordyb efter svagheder; prioritér retarderet tid, stråling og felttransformation. Opgavelistens 12.46–50 bevares, mens indledningens 12.45 noteres som mulig forståelseskontrol. Kapitel 10: 12 blokke, M22–M29, 10.4 efter blok 2, 10.3 og ordinær 2019 B efter blok 4. 15 verificerede eksamensreferencer i kapitel 10 (12 potentialblokke, 3 bevægende punktladninger). Studiemål: teori til og med kapitel 12 senest 10. januar, derefter LC-minikursus og EM1/EM2-eksamenstræning.
 
 ## EM1 · Komprimeret eksamensrepetition
 
@@ -81,6 +81,6 @@ Den konkrete, kildebaserede plan findes i [EM1_EKSAMENSPLAN.md](EM1_EKSAMENSPLAN
 
 ## Næste trin
 1. Færdiggør indskrivning af §9.3.3 fra 7.1 (kompleks bølgevektor) til 7.6 og M14.5, derefter mundtlig selvtest. Indhent udskudte ugeopgaver i separat session; fortsæt §9.4 og §9.5 i bogens rækkefølge.
-2. Fortsæt efter planen for kapitel 10–12 og indarbejd nye ugesedler. Før hver undervisningsdel kontrolleres bogens originale afsnit og relevante opgavetekster.
+2. Fortsæt efter planen for kapitel 10–12 med de integrerede uge 5–7-opgaver. Før hver undervisningsdel kontrolleres bogens originale afsnit og relevante opgavetekster.
 3. Eksamenstræning prioriteres efter kapitel 12 og LC-minikursus, med mål om start i januar før den officielle oplæsningsuge.
 4. Før EM1-start: fastlæg eksamensdato, vælg ubrugt prøveeksamenssæt, og indhent eventuelle manglende fodnoter og afleveringsopgaver.
