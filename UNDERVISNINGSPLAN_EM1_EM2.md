@@ -1,6 +1,14 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.7 · 14. december 2026
+Version 1.8 · 16. december 2026
+
+## Arbejdsform fra 16. december 2026 (forrang ved uoverensstemmelse)
+
+- **Fase 1:** Dæk teorien i kapitel 9–12 i bogens faglige rækkefølge med fysisk forståelse, centrale udledninger og løsningsorienterede noter. Regn kun udvalgte aktuelle opgaver, når de giver faglig forståelse eller en ny metode; øvrige opgaver forbliver registreret til senere. Ingen påstand om selvstændig beherskelse.
+- **Fase 2:** Efter teorien og Levi-Civita-minikurset trænes autentiske EM1/EM2-eksamensopgaver og udskudte ugeopgaver aktivt. Udbyg tematisk formelark og metodeark ud fra de reelle opgavetyper og fejl.
+- **Noter:** Først kort fysisk idé og definitioner; derefter hvad der er givet, hvilken størrelse der søges, den relevante formel, fremgangsmåde/indsættelse, gyldighed og fortolkning. Bevar centrale udledninger, når de bidrager til forståelse eller en genbrugelig løsningsmetode, men undlad lange gentagelser og afledte formler, som nemt genskabes. Vis især sammenhænge mellem kendte og søgte størrelser, praktiske beregningstrin, kompleks notation og grænsetilfælde. Eksamenstræning og egentligt formelark samles senere.
+- **Nummerering:** Undervisningsblokke er de primære numre (fx 22.1–22.5), Griffiths-afsnit er kildehenvisninger. Vis antal gennemførte/planlagte moduler for hele EM2, kapitlet, emnegruppen og det aktuelle modul; opgavestatus og selvstændig beherskelse separat. Skriv noter i håndterbare dele ved behov.
+- **Aktuel position:** 21/27 kapitel-9-moduler gennemgået med noter/methoder; modul 22's teori er gennemgået, men noter 22.1–22.4 afventer indskrivning, og 22.5 samt M17 samles bagefter. Tidligere statuslinjer i dokumentet er historiske. Der er 13 almindelige kapitel-9-opgaveenheder og 1 frivillig; 9.8 og 9.9 gennemgået i dialog, øvrige afventer helt eller delvist; ingen ny selvstændig beherskelse registreret. De aktuelle opgavelister og kildekrav bevares.
 
 ## Formål og arbejdsform
 
