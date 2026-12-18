@@ -1,14 +1,14 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.8 · 16. december 2026
+Version 1.9 · 18. december 2026
 
-## Arbejdsform fra 16. december 2026 (forrang ved uoverensstemmelse)
+## Arbejdsform aftalt 16.–18. december 2026 (forrang ved uoverensstemmelse)
 
 - **Fase 1:** Dæk teorien i kapitel 9–12 i bogens faglige rækkefølge med fysisk forståelse, centrale udledninger og løsningsorienterede noter. Regn kun udvalgte aktuelle opgaver, når de giver faglig forståelse eller en ny metode; øvrige opgaver forbliver registreret til senere. Ingen påstand om selvstændig beherskelse.
 - **Fase 2:** Efter teorien og Levi-Civita-minikurset trænes autentiske EM1/EM2-eksamensopgaver og udskudte ugeopgaver aktivt. Udbyg tematisk formelark og metodeark ud fra de reelle opgavetyper og fejl.
-- **Noter:** Først kort fysisk idé og definitioner; derefter hvad der er givet, hvilken størrelse der søges, den relevante formel, fremgangsmåde/indsættelse, gyldighed og fortolkning. Bevar centrale udledninger, når de bidrager til forståelse eller en genbrugelig løsningsmetode, men undlad lange gentagelser og afledte formler, som nemt genskabes. Vis især sammenhænge mellem kendte og søgte størrelser, praktiske beregningstrin, kompleks notation og grænsetilfælde. Eksamenstræning og egentligt formelark samles senere.
-- **Nummerering:** Undervisningsblokke er de primære numre (fx 22.1–22.5), Griffiths-afsnit er kildehenvisninger. Vis antal gennemførte/planlagte moduler for hele EM2, kapitlet, emnegruppen og det aktuelle modul; opgavestatus og selvstændig beherskelse separat. Skriv noter i håndterbare dele ved behov.
-- **Aktuel position:** 21/27 kapitel-9-moduler gennemgået med noter/methoder; modul 22's teori er gennemgået, men noter 22.1–22.4 afventer indskrivning, og 22.5 samt M17 samles bagefter. Tidligere statuslinjer i dokumentet er historiske. Der er 13 almindelige kapitel-9-opgaveenheder og 1 frivillig; 9.8 og 9.9 gennemgået i dialog, øvrige afventer helt eller delvist; ingen ny selvstændig beherskelse registreret. De aktuelle opgavelister og kildekrav bevares.
+- **Noter:** Brug lærebogens afsnitstitler og numre som overskrifter; angiv udgave, trykte sider og ved behov specifikke lignings-/figurnumre. Giv kort fysisk idé, definitioner og antagelser, centrale matematiske udledninger med forklarende mellemtrin, derefter løsningsorienterede metoder: hvad er givet/søgt, formelvalg, praktisk beregning, gyldighed og fortolkning. Medtag tegnevenlige figurer/skitser med akser, retninger, symboler og markeringer, hvor de giver faglig værdi, samt evt. en kort tegnevejledning. Undgå unødvendig gentagelse; centrale udledninger skal ikke udelades alene for at spare notetekst. Eksamenstræning og egentligt formelark samles senere.
+- **Nummerering:** Fra 18. december bruges Griffiths' faktiske afsnitsnumre som primære overskrifter i undervisning og noter (fx §9.5.1, Wave Guides, s. 430–433); undervisningsmoduler og deltrin tælles separat, fx 24. modul af 27, deltrin 1 af 4. Vis både hvor mange undervisningsmoduler hvert bogafsnit omfatter og progression for kapitel/emne/samlet EM2; opgavestatus og dokumenteret beherskelse separat. Bevar M-numre og allerede gennemførte blokke; ældre noter skal ikke omskrives alene af hensyn til nummerering.
+- **Aktuel position:** 23/27 kapitel-9-moduler gennemgået i dialog, samlet 23/67; §9.4 afsluttet som teori, M1–M18 samt noter til modul 23 præsenteret (seneste indskrivning ikke særskilt bekræftet). Næste: §9.5.1 Wave Guides, modul 24, derefter §9.5.2 og §9.5.3 (25–26), samt senere repetition 27. Tidligere statuslinjer i dokumentet er historiske. Der er 13 almindelige kapitel-9-opgaveenheder og 1 frivillig; 9.8 og 9.9 gennemgået i dialog, øvrige afventer helt eller delvist; ingen ny selvstændig beherskelse registreret. De aktuelle opgavelister og kildekrav bevares.
 
 ## Formål og arbejdsform
 
