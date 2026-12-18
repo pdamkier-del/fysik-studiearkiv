@@ -1,6 +1,6 @@
 # Undervisningsplan for elektromagnetisme (EM1 og EM2)
 
-Version 1.10 · 18. december 2026
+Version 1.11 · 18. december 2026
 
 ## Arbejdsform aftalt 16.–18. december 2026 (forrang ved uoverensstemmelse)
 
@@ -8,6 +8,7 @@ Version 1.10 · 18. december 2026
 - **Fase 2:** Efter teorien og Levi-Civita-minikurset trænes autentiske EM1/EM2-eksamensopgaver og udskudte ugeopgaver aktivt. Udbyg tematisk formelark og metodeark ud fra de reelle opgavetyper og fejl.
 - **Noter:** Brug lærebogens afsnitstitler og numre som overskrifter; angiv udgave, trykte sider og ved behov specifikke lignings-/figurnumre. Giv kort fysisk idé, definitioner og antagelser, centrale matematiske udledninger med forklarende mellemtrin, derefter løsningsorienterede metoder: hvad er givet/søgt, formelvalg, praktisk beregning, gyldighed og fortolkning. Medtag tegnevenlige figurer/skitser med akser, retninger, symboler og markeringer, hvor de giver faglig værdi, samt evt. en kort tegnevejledning. Undgå unødvendig gentagelse; centrale udledninger skal ikke udelades alene for at spare notetekst. Eksamenstræning og egentligt formelark samles senere.
 - **Generel notestruktur (alle fysikkurser):** Aftalt 18. december 2026: Saml håndskrevne noter efter hvert fagligt underafsnit i den anvendte lærebog (typisk §X.X.N, fx §9.5.1), ikke efter hvert undervisningstrin og ikke først efter hele kapitlet. Afsnittet gennemgås først i planlagte moduler/deltrin; derefter ét samlet, løsningsorienteret noteafsnit med tegnevenlige figurer, centrale udledninger med eksplicitte operatorer og mellemregninger, antagelser, fysiske fortolkninger og relevant metodeark. Afvig kun, når den studerende ønsker det. Denne aftale gælder også EM2 kapitel 10–12 og kommende kvantemekanikkurser (Kvant 1–2), med hvert kursus' egen lærebog, nummerering og verificerede opgaver; ingen ny kvantepensumplan fastlægges her.
+- **Opgaveplacering (alle fysikkurser):** Undersøg hver faktisk tildelt ugeopgave og udvalgt autentisk eksamensopgave mod lærebog og kursuspensum før undervisning. Registrér præcis det tidligste bogafsnit, efter hvilket alle nødvendige forudsætninger er dækket; ved flere emner bruges seneste nødvendige afsnit og øvrige forudsætninger angives. Skeln mellem faglig klarhed, anbefalet regnetidspunkt og status. Placér udledningsopgaver i teorien hvis hensigtsmæssigt, men markér ikke automatisk en opgave løst, hvis den kræver en anden fremgangsmåde eller selvstændig løsning. Øvrige opgaver kan udskydes til eksamensfasen. Vis efter hvert bogafsnit hvilke konkrete opgaver der nu er tilgængelige og deres status. Anvendes også for Kvant 1–2, når faktisk opgaveliste og bog foreligger.
 - **Nummerering:** Fra 18. december bruges Griffiths' faktiske afsnitsnumre som primære overskrifter i undervisning og noter (fx §9.5.1, Wave Guides, s. 430–433); undervisningsmoduler og deltrin tælles separat, fx 24. modul af 27, deltrin 1 af 4. Vis både hvor mange undervisningsmoduler hvert bogafsnit omfatter og progression for kapitel/emne/samlet EM2; opgavestatus og dokumenteret beherskelse separat. Bevar M-numre og allerede gennemførte blokke; ældre noter skal ikke omskrives alene af hensyn til nummerering.
 - **Aktuel position:** 23/27 kapitel-9-moduler gennemgået i dialog, samlet 23/67; §9.4 afsluttet som teori, M1–M18 samt noter til modul 23 præsenteret (seneste indskrivning ikke særskilt bekræftet). Næste: §9.5.1 Wave Guides, modul 24, derefter §9.5.2 og §9.5.3 (25–26), samt senere repetition 27. Tidligere statuslinjer i dokumentet er historiske. Der er 13 almindelige kapitel-9-opgaveenheder og 1 frivillig; 9.8 og 9.9 gennemgået i dialog, øvrige afventer helt eller delvist; ingen ny selvstændig beherskelse registreret. De aktuelle opgavelister og kildekrav bevares.
 
@@ -83,6 +84,34 @@ Opgaveplan: se kapitel-9-manuskriptet. 16/27 planlagte blokke gennemgået (inkl.
 
 ## EM2 · Kapitel 10–12
 [Samlet undervisningsplan for kapitel 10–12](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md): 12 + 12 + 16 planlagte blokke i Griffiths' rækkefølge; metodeforslag M22–M49, konkrete eksamensreferencer og tidsestimater. §10.2.2 udelades ifølge kursusprogrammet. Uge 5 og den afsluttende uge 6–7 er integreret. Kapitel 10–12 har samlet 18 tildelte opgaveenheder (9/4/5), heraf 15 fra uge 6–7. Gennemse alle og fordyb efter svagheder; prioritér retarderet tid, stråling og felttransformation. Opgavelistens 12.46–50 bevares, mens indledningens 12.45 noteres som mulig forståelseskontrol. Kapitel 10: 12 blokke, M22–M29, 10.4 efter blok 2, 10.3 og ordinær 2019 B efter blok 4. 15 verificerede eksamensreferencer i kapitel 10 (12 potentialblokke, 3 bevægende punktladninger). Studiemål: teori til og med kapitel 12 senest 10. januar, derefter LC-minikursus og EM1/EM2-eksamenstræning.
+
+### EM2 – Ugeopgavernes tidligste bogafsnit (Griffiths 5. udgave)
+
+Placeringerne er pædagogiske og bygger på de tidligere verificerede opgavelister og detaljerede kapitelplaner. Det er ikke en ordre om at regne alle opgaver straks. Ved afsnit med flere moduler kan en opgave være klar tidligere end afsnittets afslutning; her vises bogafsnittet som reference.
+
+| Kapitel | Efter bogafsnit | Opgaver / forudsætninger |
+|---|---|---|
+| 9 | 9.1.4 | 9.8 |
+| 9 | 9.2.2 | 9.9, 3b; Levi-Civita-øvelse når indeksmetoden er trænet (udskudt til minikursus) |
+| 9 | 9.2.3 | 9.11, 9.13, 3a |
+| 9 | 9.3.3 | 9.41 (frivillig) |
+| 9 | 9.4.1 | 3c |
+| 9 | 9.4.2 | 9.36 (genbrug 9.2.3) |
+| 9 | 9.5.1 | 9.28 (delvis integreret; den krævede Maxwell-substitution i b skal stadig kontrolleres) |
+| 9 | 9.5.2 | 9.30, 9.31 |
+| 9 | 9.5.2 + supplement om lukkede resonanshulrum | 9.42 (kan praktisk placeres efter 9.5.3) |
+| 10 | 10.1.1 | 10.4 |
+| 10 | 10.1.2 | 10.3, ordinær EM2 2019 B4–B5 |
+| 10 | 10.1.3 | 10.6 |
+| 10 | 10.1.4 | 10.8, 10.9 |
+| 10 | 10.2.1 | 10.12 |
+| 10 | 10.3.1 | 10.16, 10.17 |
+| 11 | 11.1.2 | 11.1, 11.3 |
+| 11 | 11.1.3 | 11.6 |
+| 11 | 11.2.1 | 11.14 |
+| 12 | 12.3.2 | 12.46–50 (genbrug Lorentztransformationer, relativistisk mekanik og EM2 kap. 9; begynd efter de relevante deltrin) |
+
+Kildeplaner: [kapitel 9](EM2_KAPITEL9_UNDERVISNINGSMANUSKRIPT.md), [kapitel 10–12](EM2_KAPITEL10_12_UNDERVISNINGSPLAN.md). Ugearkets 12.45 forbliver mulig forståelseskontrol, ikke ekstra obligatorisk enhed. Fuld opgave-/eksamensstatus bevares i kapitelplanerne.
 
 ## EM1 · Komprimeret eksamensrepetition
 
