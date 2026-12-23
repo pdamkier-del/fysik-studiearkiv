@@ -1,9 +1,12 @@
 # EM2 – Kapitel 9: fast undervisningsmanuskript
-Opdateret 13. december 2026 · Griffiths 5. udgave, trykte sider 390–441.
+Opdateret 23. december 2026 · Griffiths 5. udgave, pensum s. 390–436. Afslutningen af §9.5.3 på s.437 samt resonanshulrum til den tildelte opgave 9.42 er korte supplementer; opgaver kan stå uden for teorisiderne.
 Dette er en forberedt lektionsrækkefølge og fagligt manuskript i stikord, ikke færdige elevnoter eller gengivelse af lærebogen. Følg rækkefølgen. De otte moduler i den fælles plan er kun praktiske grupperinger.
 
+## Aktuelt pr. 23. december 2026 (forrang over tidligere status)
+24/27 undervisningsmoduler gennemgået i dialog, i alt 24/55 for kapitel 9–12 efter ny pensumafgrænsning. §9.5.1-noter på afsluttende longitudinale randbetingelser. Næste: §9.5.2 – TE-bølger i en rektangulær bølgeleder (s. 433–436), modul 25, derefter §9.5.3 – Koaksial transmissionslinje (modul 26). Afslut supplement om resonanshulrum og saml kapitel-9-ugeopgaver før kapitel 10; Levi-Civita forbliver til minikursus, 9.41 frivillig. §9.5.2 har fire undervisningstrin, men ét samlet notestykke. Brug altid bogens præcise paragrafnummer med dansk overskrift og trykte sidetal; modul og deltrin vises særskilt. Ingen ny selvstændig opgavebeherskelse registreret. Fra kapitel 10 regnes opgaver efter relevante bogafsnit.
+
 ## Regler for undervisningen
-- Den fælles plan v1.5 har forrang for arbejdsformen: hele lektionens teori før noter; metoder direkte efter relevant teori i de samlede noter; mundtlig forskningsorienteret selvtest uden noter efter lektionen. Undgå gentagelser og bevar hele pensum. Ugeopgaver kan samles i særskilte sessioner.
+- Den fælles plan v1.13 har forrang for arbejdsformen: hele lektionens teori før noter; metoder direkte efter relevant teori i de samlede noter; mundtlig forskningsorienteret selvtest uden noter efter lektionen. Undgå gentagelser og bevar hele pensum. Ugeopgaver kan samles i særskilte sessioner.
 - Åbn det aktuelle afsnit i Griffiths før undervisning. Følg bogens delafsnit, notation, eksempler og progression; afslut det aktuelle afsnit før næste.
 - For hver lektion: (1) læseanker og mål, (2) fysisk idé med korrekt figur, (3) bogens udledning trinvis, (4) korte håndskrivbare noter, (5) nummereret opgavemetode med gyldighed, (6) gennemse relevante eksamensopgaver som metodegrundlag; regn aktuelle ugeopgaver én ad gangen, (7) feedback og afslutningskontrol.
 - Noter: adskil fysisk intuition, matematik og opgavemetoder. Angiv symboler/enheder, antagelser og begrænsninger. Brug korrekte koordinatakser, skalaer, vektorer og fortegn. Skitser skal være lette at tegne efter.
