@@ -1,10 +1,10 @@
 # EM2 – Undervisningsplan kapitel 10–12
-Opdateret 23. december 2026 · Planlagt undervisning, ikke færdige noter eller løsningsforslag.
+Opdateret 31. december 2026 · Planlagt undervisning og registreret progression, ikke færdige noter eller løsningsforslag.
 
 Følger [den fælles undervisningsmetode](UNDERVISNINGSPLAN_EM1_EM2.md) og [kapitel 9](EM2_KAPITEL9_UNDERVISNINGSMANUSKRIPT.md). Kilder: Griffiths, Introduction to Electrodynamics, 5. udgave (2024), trykte sider 442–467, 472–482 og 487–493, 547–549 og 554–574; Program EM2 2026–2027; 15 gamle EM2-eksamenssæt. Bogens indholdsfortegnelse og eksamenshenvisninger er kontrolleret mod tekstudtræk. Originalside, figurer, formler og eventuelt facit kontrolleres før brug. Ingen originale kursusfiler offentliggøres.
 
 ## Pensumafgrænsning aftalt 23. december 2026
-Den studerendes eksakte pensumliste styrer (Griffiths 5. udgave): kap. 10 s. 442–467 (10.2.2 udelades ifølge kursusprogrammet); kap. 11 s. 472–482 og 487–493; kap. 12 s. 547–549 og 554–574. §11.1.4 og §11.3.1 indledes kun inden for de anførte sider; §11.3.2 og resten af de udeladte sider er ikke fast undervisning. §12.1 og §12.2.1–3 er forudsætninger, repeteres kun efter behov. §12.2.4 begrænses til s. 547–549. Bevar samtlige tildelte ugeopgaver, også hvis opgaven står på en side uden for teoripensum. Suppler kun konkret efter opgavebehov og mærk det som supplement. Tidligere estimater er historiske, ikke nye tidsløfter. Moduler 12+8+8, samlet med kap. 9 55 (24/55 gennemgået i dialog pr. 23/12). M-numre bevares, også for metoder der nu kun er behovsstyret repetition eller perspektivering.
+Den studerendes eksakte pensumliste styrer (Griffiths 5. udgave): kap. 10 s. 442–467 (10.2.2 udelades ifølge kursusprogrammet); kap. 11 s. 472–482 og 487–493; kap. 12 s. 547–549 og 554–574. §11.1.4 og §11.3.1 indledes kun inden for de anførte sider; §11.3.2 og resten af de udeladte sider er ikke fast undervisning. §12.1 og §12.2.1–3 er forudsætninger, repeteres kun efter behov. §12.2.4 begrænses til s. 547–549. Bevar samtlige tildelte ugeopgaver, også hvis opgaven står på en side uden for teoripensum. Suppler kun konkret efter opgavebehov og mærk det som supplement. Tidligere estimater er historiske, ikke nye tidsløfter. Moduler 12+8+8, samlet med kap. 9 55 (24/55 gennemgået i dialog pr. 23/12; aktuel status nedenfor). M-numre bevares, også for metoder der nu kun er behovsstyret repetition eller perspektivering.
 
 ## Rammer
 - Bogens nummerering anvendes som primær overskrift med en dansk titel og trykte sidetal (fx §10.1.1 – Skalar- og vektorpotentialer, s. 442–445). Angiv modul og deltrin separat. Der skrives ét samlet noteafsnit per bogparagraf, ikke per deltrin.
@@ -17,17 +17,17 @@ Den studerendes eksakte pensumliste styrer (Griffiths 5. udgave): kap. 10 s. 442
 ## Oversigt og milepæle
 | Kapitel | Lektioner | Teoritid inkl. noter | Målperiode |
 |---|---:|---|---|
-| 9 | 24/27 gennemgået i dialog pr. 23/12; §9.5.1-noter afsluttes | Revurderes efter faktiske opgaver | Før kapitel 10 |
-| 10 | 0/12 | 6–8,5 timer teori/noter; ca. 9,5–13,5 timer inkl. uge 5–7 og selvtest | 16.–20. december (studiemål) |
+| 9 | 27/27 teori gennemgået pr. 26/12; ugeopgaver føres særskilt | Revurderes efter faktiske opgaver | Før kapitel 10 |
+| 10 | 6/12 teori gennemgået i dialog; blok 6 noter, metode og opgaver afventer | 6–8,5 timer teori/noter; ca. 9,5–13,5 timer inkl. uge 5–7 og selvtest | 16.–20. december (studiemål) |
 | 11 | 0/8 | Kortere end tidligere 6–9 timer; revurderes | Efter kapitel 10 |
 | 12 | 0/8 | Kortere end tidligere 8–12 timer; revurderes | Efter kapitel 11 |
 | Eksamenstræning | separat | fastlægges senere | 18.–22. januar |
 Officielt program: uge 50 kap. 9–10; uge 51 §§10.1–10.3, dog ikke 10.2.2; juleferie uge 52–53; uge 1 kap. 11; uge 2 kap. 12; eksamen uge 4 (25.–29. januar 2027, præcis dato ikke angivet). Samlet 31 resterende planlagte blokke pr. 23/12, heraf 1 til kapitel-9-repetition; ugeopgaver regnes særskilt fra teoritælleren. Det tidligere estimat 30–45 timer er ikke længere et samlet estimat, da de afsluttende ugeopgaver er kommet. Foreløbigt tillæg 6–9 effektive timer for de 15 nye opgaver (inkl. integration i teori), fordelt over kapitlerne; revurder efter faktisk tempo. Afleveringer, lab og egentlig eksamenstræning er ikke medregnet. Personlige milepæle er forslag, ikke officielle frister.
 
 ## Kapitel 10 – Potentialer og felter (s. 442–467)
-0/12 lektioner; 0/9 ugeopgaveenheder (3 fra uge 5 inkl. ord. 2019 B, 6 fra uge 6–7). 15 verificerede eksamensblokke med eksplicit potentialindhold eller felter fra jævnt bevægende punktladninger, heraf 12 til 10.1 og 3 til 10.3. Ingen selvstændig blok udvalgt til 10.2. Ikke en udtømmende klassifikation af indirekte relevante spørgsmål.
+31/12: 6/12 teoriblokke gennemgået i dialog, heraf blok 6 præsenteret uden bekræftet noteskrivning eller selvstændig beherskelse. 1/9 ugeopgaveenheder bekræftet løst (10.4), yderligere to gennemgået (10.3, 10.6). 3 enheder fra uge 5 inkl. ord. 2019 B, 6 fra uge 6–7. Ord. 2019 B er faktisk tildelt, men selvstændig eksamenstræning er en senere fase. 15 verificerede eksamensblokke med eksplicit potentialindhold eller felter fra jævnt bevægende punktladninger, heraf 12 til 10.1 og 3 til 10.3. Ingen selvstændig blok udvalgt til 10.2. Ikke en udtømmende klassifikation af indirekte relevante spørgsmål.
 
-### 10.1 Potentialformulering (0/6), s.442–450
+### 10.1 Potentialformulering (6/6 teori gennemgået i dialog; blok 6 noter og opgaver afventer), s.442–450
 | Blok | Afsnit | Indhold, udledning og metode | Opgavestop |
 |---|---|---|---|
 | 1 | 10.1.1.1, s.442–445 | Skalar- og vektorpotentialer: B=curl A, E=−grad V−∂A/∂t; udled fra Maxwell, hvorfor E ikke alene er en gradient; M22 | — |
@@ -53,21 +53,21 @@ Figur: kilde r′ ved t_r=t−R/c, observatør r ved t. Ingen selvstændig eksam
 | 11 | 10.3.2.1, s.462–467 | Differentiering af retarderede størrelser; E og B fra bevæget og accelereret punktladning, hastigheds-/accelerationsled, afstandsafhængighed; M29.1 |
 | 12 | 10.3.2.2 | Konstant hastighed, geometri, specialtilfælde og lavhastighedsgrænse, nær-/strålingsfelt, overgang til kap.11 og 12; M29.2 |
 
-### Uge 5 – aktiv opgaveregning (0/3 opgaveenheder; B4 og B5 tælles som to stop)
+### Uge 5 – aktiv opgaveregning (1/3 enheder bekræftet løst; 10.3 gennemgået; B4 og B5 er to stop i én enhed)
 Kilde: EM2_opgaver_uge5.pdf, s.1, og Griffiths 5. udgave s.446. Opgavenumrene styrer, hvor ugesedlens sidetal afviger.
 | Opgave | Efter blok | Fokus | Status |
 |---|---:|---|---|
-| 10.4 | 2 | Planbølge fra A, E/B, Maxwell i vakuum og dispersion | Ikke startet |
-| 10.3 | 4 | Radialt potential, E/B og kilder, gaugefunktion | Ikke startet |
+| 10.4 | 2 | Planbølge fra A, E/B, Maxwell i vakuum og dispersion | Løst, bekræftet 31/12 |
+| 10.3 | 4 | Radialt potential, E/B og kilder, gaugefunktion | Gennemgået i dialog; selvstændig løsning ikke bekræftet |
 | Ord. 2019 B4 | 4 | Gauge med A′=0 | Ikke startet |
 | Ord. 2019 B5 | 4 | E/B, ladningstæthed og skitse | Ikke startet |
 
 Øvrige uge-5-opgaver 9.28, 9.30, 9.31 og 9.42 ligger i kapitel-9-manuskriptet. 10.5 er alene et muligt teorianker. 10.8 og 10.9 er nu tildelte ugeopgaver og integreres i modul 6.
 
-### Uge 6–7 – kapitel 10 (0/6)
+### Uge 6–7 – kapitel 10 (0/6 bekræftet løst; 10.6 gennemgået)
 | Opgave | Efter blok | Fokus | Status |
 |---|---:|---|---|
-| 10.6 | 5 | Konstruér Lorenz-gauge via inhomogen bølgeligning; mulighed for V=0/A=0 | Ikke startet |
+| 10.6 | 5 | Konstruér Lorenz-gauge via inhomogen bølgeligning; mulighed for V=0/A=0 | Gennemgået sammen 31/12; selvstændig løsning ikke bekræftet |
 | 10.8 | 6 | Total afledt af A i homogent B; kontrollér Lorentzkraft i potentialform | Ikke startet |
 | 10.9 | 6 | Udled energiligning (10.23) | Ikke startet |
 | 10.12 | 8 | Retarderet A og E i centrum af strømsløjfe med I=kt; hvorfor B kræver rumlig information | Ikke startet |
@@ -108,7 +108,7 @@ Alle 15 eksamens-PDF'er i de to kursus-ZIP-arkiver genåbnet via pdftotext -layo
 | 29 | Felter fra bevæget punktladning, generel metode og specialtilfælde |
 
 ### Arbejdsform og tidsplan for kapitel 10
-Noter efter hele lektionen, centrale udledninger, metoder placeret direkte ved teorien, korte mundtlige selvtests. Gamle eksamensreferencer anvendes primært som metodegrundlag. Fire fleksible studiesessioner: (1) blok 1–3 + 10.4, 2–2,5 t; (2) blok 4–6 + 10.3 og ord. 2019 B, 2–3 t; (3) blok 7–9, 1,5–2 t; (4) blok 10–12 og repetition, 2–3 t. Det oprindelige skøn 7,5–10,5 t omfattede uge 5; med uge 6–7 lægges foreløbigt 2–3 t til, dvs. 9,5–13,5 t. Fordel de nye opgaver efter nedenstående stop; de fire sessioner kan udvides eller suppleres. Bevar fuldt pensum; justér efter faktisk tid og forståelse. Ingen påstand om at kapitlet er startet.
+Noter efter hele lektionen, centrale udledninger, metoder placeret direkte ved teorien, korte mundtlige selvtests. Gamle eksamensreferencer anvendes primært som metodegrundlag. Fire fleksible studiesessioner: (1) blok 1–3 + 10.4, 2–2,5 t; (2) blok 4–6 + 10.3 og ord. 2019 B, 2–3 t; (3) blok 7–9, 1,5–2 t; (4) blok 10–12 og repetition, 2–3 t. Det oprindelige skøn 7,5–10,5 t omfattede uge 5; med uge 6–7 lægges foreløbigt 2–3 t til, dvs. 9,5–13,5 t. Fordel de nye opgaver efter nedenstående stop; de fire sessioner kan udvides eller suppleres. Bevar fuldt pensum; justér efter faktisk tid og forståelse. Aktuel position 31/12: §10.1.4 (blok 6) teori præsenteret i dialog. Næste: samlede noter og M26, derefter de tildelte 10.8 og 10.9; fortsæt med §10.2.1, når klar. 10.5 er ikke tildelt. Eksamensreferencer bruges til metoder, selvstændig eksamensregning senere.
 
 ## Kapitel 11 – Stråling (s. 472–482 og 487–493)
 0/8 lektioner; 6 udvalgte eksamensreferencer; 0/4 ugeopgaveenheder (uge 6–7).
@@ -181,7 +181,7 @@ Foreløbigt 2–3 t ud over teoriskøn; prioritér 12.46–48 til praktisk feltt
 M38–M43 er forudsat og repeteres efter behov: 38 Lorentztransformér rum/tid; 39 tidsdilatation/længdekontraktion; 40 hastighedstransformation; 41 interval/firevektorer; 42 energi/impuls; 43 relativistiske bevarelsesproblemer. Pensum: 44 relativistisk kraft/bevægelse; 45 E/B-transformation; 46 kraft/energi/impuls i forskellige systemer; 47 feltinvarianter; 48 felttensor/transformation; 49 firepotential og Maxwell i tensornotation.
 
 ## Kontrol og progression
-Alle ovenstående lektioner i kapitel 10–12 er ikke startet. Planen er et fagligt skelet, ikke fuldt verificerede udledningsmanuskripter. Før hvert afsnit: genåbn bog og eksamensreferencer, udarbejd detaljerede små trin og konkrete noter, integrér aktuel ugeseddel. Vis altid samlet kapitelprogression, aktuelt hoved-/underafsnit og separate tællere for ugeopgaver og eksamensreferencer. Tidsestimat er et fagligt skøn. Ingen facit eller originale eksamenstekster gengives her.
+Status 31/12: 33/55 teoriblokke gennemgået i dialog samlet (kap. 9: 27/27; kap. 10: 6/12; kap. 11–12: 0/8 hver). 22 teoriblokke mangler at blive gennemgået; noter, ugeopgaver og beherskelse tælles særskilt. Aktuelt §10.1.4, noter/metode M26 og 10.8–10.9. Delvis gennemgang er ikke lig med selvstændig beherskelse. Planen er et fagligt skelet, ikke fuldt verificerede udledningsmanuskripter. Før hvert afsnit: genåbn bog og eksamensreferencer, udarbejd detaljerede små trin og konkrete noter, integrér aktuel ugeseddel. Vis altid samlet kapitelprogression, aktuelt hoved-/underafsnit og separate tællere for ugeopgaver og eksamensreferencer. Tidsestimat er et fagligt skøn. Ingen facit eller originale eksamenstekster gengives her.
 
 ## Kildekontrol 14. december 2026 – afsluttende ugeopgaver
-EM2_opgaver_uge6og7.pdf, s.1, læst via pdftotext -layout; alle 15 listede opgaver og den nævnte 12.45 genfundet i den uploadede Griffiths 5. udgave via tekstudtræk. 15 nye enheder: 6/4/5. Sammen med uge 5 er der 18 ugeopgaveenheder i kapitel 10–12 (9/4/5), alle ikke startet. Underviseren anbefaler overblik over alle og fordybelse efter svagheder; uge 8 er opsamling og gamle eksamener. Placeringer, prioritering og tidsestimater er pædagogiske valg, ikke officielle frister. Ingen originalfiler publiceret. Den oprindelige kilderegistrering 14/12 havde 12+12+16 moduler; revideret 23/12 til 12+8+8 efter præcis pensumafgrænsning, med uændret opgaveliste og metode-ID'er.
+EM2_opgaver_uge6og7.pdf, s.1, læst via pdftotext -layout; alle 15 listede opgaver og den nævnte 12.45 genfundet i den uploadede Griffiths 5. udgave via tekstudtræk. 15 nye enheder: 6/4/5. Sammen med uge 5 er der 18 ugeopgaveenheder i kapitel 10–12 (9/4/5), alle ikke startet på tidspunktet for kildekontrollen. Underviseren anbefaler overblik over alle og fordybelse efter svagheder; uge 8 er opsamling og gamle eksamener. Placeringer, prioritering og tidsestimater er pædagogiske valg, ikke officielle frister. Ingen originalfiler publiceret. Den oprindelige kilderegistrering 14/12 havde 12+12+16 moduler; revideret 23/12 til 12+8+8 efter præcis pensumafgrænsning, med uændret opgaveliste og metode-ID'er.
